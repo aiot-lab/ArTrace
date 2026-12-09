@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+engine/build/
+engine/build-*/
+*.so
+*.o
+*.ptx
+compile_commands.json
+
+# Virtual environments and fetched source dependencies
+.venv/
+.deps/
+
+# Python caches and packaging metadata
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Generated outputs
+renderer_outputs/
+*.png
+*.npy
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

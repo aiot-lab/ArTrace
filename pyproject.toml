@@ -1,0 +1,46 @@
+[project]
+dependencies = [
+  "jupyter>=1.1.1",
+  "loguru>=0.7.3",
+  "nanobind==2.7.0",
+  "numpy>=2.2.6",
+  "pybind11>=3.0.1",
+  "pytest>=8.4.1",
+  "scipy>=1.15.3",
+  "typing-extensions>=4.15.0",
+  "torch==2.6.0",
+  "matplotlib>=3.10.7",
+  "trimesh>=4.10.0",
+  "shapely>=2.1.2",
+  "tqdm>=4.67.1",
+  "opencv-python>=4.11.0.86",
+  "plotly>=6.5.0",
+  "h5py>=3.15.1",
+  "scikit-image>=0.25.2",
+]
+description = "ARTrace (ART): Differentiable GPU Acoustic Ray Tracing with CUDA, OptiX, and Dr.Jit"
+name = "art"
+readme = "README.md"
+requires-python = ">=3.10"
+version = "0.1.0"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["art_engine"] 
+
+[tool.setuptools.package-data]
+"*" = ["*.so"]
+
+# [build-system]
+# build-backend = "setuptools.build_meta"
+# requires = [
+#   "setuptools>=61.0",
+#   "wheel",
+#   "cmake",
+#   "ninja",
+#   "typing-extensions>=4.15.0",
+#   "numpy>=2.2.6",
+# ]

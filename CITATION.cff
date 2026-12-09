@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ArTrace in your research or software, please cite it using the metadata from this file."
+type: software
+title: "ArTrace: Differentiable GPU Acoustic Ray Tracing"
+version: 0.1.0
+date-released: 2026-12-09
+repository-code: "https://github.com/aiot-lab/ArTrace"
+url: "https://github.com/aiot-lab/ArTrace"
+authors:
+  - name: "AIoT Lab"
+keywords:
+  - acoustic ray tracing
+  - differentiable rendering
+  - room impulse response
+  - optix
+  - drjit
+  - cuda

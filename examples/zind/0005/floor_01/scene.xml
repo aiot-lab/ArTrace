@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scene version="2.0.0">
+  <!-- Concrete/brick walls -->
+  <bsdf type="diffuse" id="wall_material">
+    <rgb name="reflectance" value="0.7, 0.7, 0.6"/>
+  </bsdf>
+  <!-- Concrete floor -->
+  <bsdf type="diffuse" id="floor_material">
+    <rgb name="reflectance" value="0.6, 0.6, 0.6"/>
+  </bsdf>
+  <!-- Ceiling -->
+  <bsdf type="diffuse" id="ceiling_material">
+    <rgb name="reflectance" value="0.9, 0.9, 0.9"/>
+  </bsdf>
+  <!-- Wood door -->
+  <bsdf type="diffuse" id="door_material">
+    <rgb name="reflectance" value="0.6, 0.5, 0.4"/>
+  </bsdf>
+  <!-- Glass window -->
+  <bsdf type="diffuse" id="window_material">
+    <rgb name="reflectance" value="0.7, 0.8, 0.9"/>
+  </bsdf>
+  <!-- Opening/passthrough -->
+  <bsdf type="diffuse" id="opening_material">
+    <rgb name="reflectance" value="0.5, 0.5, 0.5"/>
+  </bsdf>
+  <shape type="obj" id="floor_0">
+    <string name="filename" value="meshes/floor_0.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_0">
+    <string name="filename" value="meshes/ceiling_0.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_0">
+    <string name="filename" value="meshes/wall_0.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_1">
+    <string name="filename" value="meshes/wall_1.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_2">
+    <string name="filename" value="meshes/wall_2.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_3">
+    <string name="filename" value="meshes/wall_3.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_4">
+    <string name="filename" value="meshes/wall_4.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_5">
+    <string name="filename" value="meshes/wall_5.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_6">
+    <string name="filename" value="meshes/wall_6.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_7">
+    <string name="filename" value="meshes/wall_7.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_1">
+    <string name="filename" value="meshes/floor_1.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_1">
+    <string name="filename" value="meshes/ceiling_1.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_8">
+    <string name="filename" value="meshes/wall_8.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_9">
+    <string name="filename" value="meshes/wall_9.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_10">
+    <string name="filename" value="meshes/wall_10.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_11">
+    <string name="filename" value="meshes/wall_11.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_12">
+    <string name="filename" value="meshes/wall_12.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_13">
+    <string name="filename" value="meshes/wall_13.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_14">
+    <string name="filename" value="meshes/wall_14.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_2">
+    <string name="filename" value="meshes/floor_2.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_2">
+    <string name="filename" value="meshes/ceiling_2.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_15">
+    <string name="filename" value="meshes/wall_15.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_16">
+    <string name="filename" value="meshes/wall_16.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_17">
+    <string name="filename" value="meshes/wall_17.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_18">
+    <string name="filename" value="meshes/wall_18.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_19">
+    <string name="filename" value="meshes/wall_19.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_3">
+    <string name="filename" value="meshes/floor_3.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_3">
+    <string name="filename" value="meshes/ceiling_3.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_20">
+    <string name="filename" value="meshes/wall_20.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_21">
+    <string name="filename" value="meshes/wall_21.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_22">
+    <string name="filename" value="meshes/wall_22.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_23">
+    <string name="filename" value="meshes/wall_23.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_24">
+    <string name="filename" value="meshes/wall_24.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_4">
+    <string name="filename" value="meshes/floor_4.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_4">
+    <string name="filename" value="meshes/ceiling_4.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_25">
+    <string name="filename" value="meshes/wall_25.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_26">
+    <string name="filename" value="meshes/wall_26.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_27">
+    <string name="filename" value="meshes/wall_27.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_28">
+    <string name="filename" value="meshes/wall_28.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_29">
+    <string name="filename" value="meshes/wall_29.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_30">
+    <string name="filename" value="meshes/wall_30.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_5">
+    <string name="filename" value="meshes/floor_5.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_5">
+    <string name="filename" value="meshes/ceiling_5.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_31">
+    <string name="filename" value="meshes/wall_31.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_32">
+    <string name="filename" value="meshes/wall_32.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_33">
+    <string name="filename" value="meshes/wall_33.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_34">
+    <string name="filename" value="meshes/wall_34.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_35">
+    <string name="filename" value="meshes/wall_35.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_36">
+    <string name="filename" value="meshes/wall_36.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_37">
+    <string name="filename" value="meshes/wall_37.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_38">
+    <string name="filename" value="meshes/wall_38.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_39">
+    <string name="filename" value="meshes/wall_39.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_6">
+    <string name="filename" value="meshes/floor_6.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_6">
+    <string name="filename" value="meshes/ceiling_6.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_40">
+    <string name="filename" value="meshes/wall_40.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_41">
+    <string name="filename" value="meshes/wall_41.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_42">
+    <string name="filename" value="meshes/wall_42.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_43">
+    <string name="filename" value="meshes/wall_43.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_44">
+    <string name="filename" value="meshes/wall_44.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_7">
+    <string name="filename" value="meshes/floor_7.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_7">
+    <string name="filename" value="meshes/ceiling_7.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_45">
+    <string name="filename" value="meshes/wall_45.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_46">
+    <string name="filename" value="meshes/wall_46.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_47">
+    <string name="filename" value="meshes/wall_47.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_48">
+    <string name="filename" value="meshes/wall_48.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_49">
+    <string name="filename" value="meshes/wall_49.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_50">
+    <string name="filename" value="meshes/wall_50.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_51">
+    <string name="filename" value="meshes/wall_51.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_52">
+    <string name="filename" value="meshes/wall_52.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_53">
+    <string name="filename" value="meshes/wall_53.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_54">
+    <string name="filename" value="meshes/wall_54.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_55">
+    <string name="filename" value="meshes/wall_55.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_8">
+    <string name="filename" value="meshes/floor_8.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_8">
+    <string name="filename" value="meshes/ceiling_8.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_56">
+    <string name="filename" value="meshes/wall_56.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_57">
+    <string name="filename" value="meshes/wall_57.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_58">
+    <string name="filename" value="meshes/wall_58.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_59">
+    <string name="filename" value="meshes/wall_59.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_60">
+    <string name="filename" value="meshes/wall_60.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_61">
+    <string name="filename" value="meshes/wall_61.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_62">
+    <string name="filename" value="meshes/wall_62.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_63">
+    <string name="filename" value="meshes/wall_63.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_64">
+    <string name="filename" value="meshes/wall_64.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_65">
+    <string name="filename" value="meshes/wall_65.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_66">
+    <string name="filename" value="meshes/wall_66.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_9">
+    <string name="filename" value="meshes/floor_9.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_9">
+    <string name="filename" value="meshes/ceiling_9.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_67">
+    <string name="filename" value="meshes/wall_67.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_68">
+    <string name="filename" value="meshes/wall_68.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_69">
+    <string name="filename" value="meshes/wall_69.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_70">
+    <string name="filename" value="meshes/wall_70.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_71">
+    <string name="filename" value="meshes/wall_71.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_72">
+    <string name="filename" value="meshes/wall_72.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_73">
+    <string name="filename" value="meshes/wall_73.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_74">
+    <string name="filename" value="meshes/wall_74.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_75">
+    <string name="filename" value="meshes/wall_75.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_76">
+    <string name="filename" value="meshes/wall_76.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_77">
+    <string name="filename" value="meshes/wall_77.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_78">
+    <string name="filename" value="meshes/wall_78.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_79">
+    <string name="filename" value="meshes/wall_79.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_80">
+    <string name="filename" value="meshes/wall_80.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_81">
+    <string name="filename" value="meshes/wall_81.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_82">
+    <string name="filename" value="meshes/wall_82.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_83">
+    <string name="filename" value="meshes/wall_83.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_84">
+    <string name="filename" value="meshes/wall_84.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_85">
+    <string name="filename" value="meshes/wall_85.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_86">
+    <string name="filename" value="meshes/wall_86.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_87">
+    <string name="filename" value="meshes/wall_87.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_88">
+    <string name="filename" value="meshes/wall_88.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_89">
+    <string name="filename" value="meshes/wall_89.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_90">
+    <string name="filename" value="meshes/wall_90.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_91">
+    <string name="filename" value="meshes/wall_91.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_92">
+    <string name="filename" value="meshes/wall_92.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_93">
+    <string name="filename" value="meshes/wall_93.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_94">
+    <string name="filename" value="meshes/wall_94.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_95">
+    <string name="filename" value="meshes/wall_95.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_96">
+    <string name="filename" value="meshes/wall_96.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_97">
+    <string name="filename" value="meshes/wall_97.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_98">
+    <string name="filename" value="meshes/wall_98.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_99">
+    <string name="filename" value="meshes/wall_99.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_100">
+    <string name="filename" value="meshes/wall_100.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_101">
+    <string name="filename" value="meshes/wall_101.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_102">
+    <string name="filename" value="meshes/wall_102.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_103">
+    <string name="filename" value="meshes/wall_103.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_104">
+    <string name="filename" value="meshes/wall_104.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_105">
+    <string name="filename" value="meshes/wall_105.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_106">
+    <string name="filename" value="meshes/wall_106.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_107">
+    <string name="filename" value="meshes/wall_107.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_108">
+    <string name="filename" value="meshes/wall_108.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_109">
+    <string name="filename" value="meshes/wall_109.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_110">
+    <string name="filename" value="meshes/wall_110.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_111">
+    <string name="filename" value="meshes/wall_111.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_112">
+    <string name="filename" value="meshes/wall_112.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_113">
+    <string name="filename" value="meshes/wall_113.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_114">
+    <string name="filename" value="meshes/wall_114.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_115">
+    <string name="filename" value="meshes/wall_115.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_116">
+    <string name="filename" value="meshes/wall_116.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_117">
+    <string name="filename" value="meshes/wall_117.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_118">
+    <string name="filename" value="meshes/wall_118.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_119">
+    <string name="filename" value="meshes/wall_119.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_120">
+    <string name="filename" value="meshes/wall_120.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_121">
+    <string name="filename" value="meshes/wall_121.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_122">
+    <string name="filename" value="meshes/wall_122.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_123">
+    <string name="filename" value="meshes/wall_123.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_124">
+    <string name="filename" value="meshes/wall_124.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_125">
+    <string name="filename" value="meshes/wall_125.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_126">
+    <string name="filename" value="meshes/wall_126.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_127">
+    <string name="filename" value="meshes/wall_127.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_128">
+    <string name="filename" value="meshes/wall_128.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_129">
+    <string name="filename" value="meshes/wall_129.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_130">
+    <string name="filename" value="meshes/wall_130.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_131">
+    <string name="filename" value="meshes/wall_131.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_132">
+    <string name="filename" value="meshes/wall_132.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_133">
+    <string name="filename" value="meshes/wall_133.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_134">
+    <string name="filename" value="meshes/wall_134.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_135">
+    <string name="filename" value="meshes/wall_135.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_136">
+    <string name="filename" value="meshes/wall_136.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_137">
+    <string name="filename" value="meshes/wall_137.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="floor_10">
+    <string name="filename" value="meshes/floor_10.obj"/>
+    <ref name="bsdf" id="floor_material"/>
+  </shape>
+  <shape type="obj" id="ceiling_10">
+    <string name="filename" value="meshes/ceiling_10.obj"/>
+    <ref name="bsdf" id="ceiling_material"/>
+  </shape>
+  <shape type="obj" id="wall_138">
+    <string name="filename" value="meshes/wall_138.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_139">
+    <string name="filename" value="meshes/wall_139.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_140">
+    <string name="filename" value="meshes/wall_140.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_141">
+    <string name="filename" value="meshes/wall_141.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_142">
+    <string name="filename" value="meshes/wall_142.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="wall_143">
+    <string name="filename" value="meshes/wall_143.obj"/>
+    <ref name="bsdf" id="wall_material"/>
+  </shape>
+  <shape type="obj" id="window_0">
+    <string name="filename" value="meshes/window_0.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_1">
+    <string name="filename" value="meshes/window_1.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_2">
+    <string name="filename" value="meshes/window_2.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_3">
+    <string name="filename" value="meshes/window_3.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_4">
+    <string name="filename" value="meshes/window_4.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_5">
+    <string name="filename" value="meshes/window_5.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_6">
+    <string name="filename" value="meshes/window_6.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_7">
+    <string name="filename" value="meshes/window_7.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_8">
+    <string name="filename" value="meshes/window_8.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_9">
+    <string name="filename" value="meshes/window_9.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_10">
+    <string name="filename" value="meshes/window_10.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <shape type="obj" id="window_11">
+    <string name="filename" value="meshes/window_11.obj"/>
+    <ref name="bsdf" id="window_material"/>
+  </shape>
+  <sensor type="perspective" id="transmitter">
+    <float name="fov" value="45"/>
+    <transform name="to_world">
+      <translate x="0.643245" y="0.240331" z="0.000000"/>
+    </transform>
+    <film type="hdrfilm">
+      <integer name="width" value="1024"/>
+      <integer name="height" value="768"/>
+    </film>
+    <sampler type="independent">
+      <integer name="sample_count" value="64"/>
+    </sampler>
+  </sensor>
+  <integrator type="path">
+    <integer name="max_depth" value="8"/>
+  </integrator>
+</scene>

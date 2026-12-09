@@ -18,9 +18,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Generated outputs
+# Generated outputs (keep committed figures under docs/assets/)
 renderer_outputs/
 *.png
+!docs/assets/*.png
 *.npy
 
 # Editor / OS

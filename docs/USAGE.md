@@ -1,6 +1,8 @@
-# Usage Guide
+# 🎛️ Usage Guide
 
-This guide explains how to load 3D room scenes, render single-band and multi-band room impulse responses (RIRs), run differentiable material optimization, record ray paths, and calibrate real-world rooms with **ARTrace**.
+This guide explains how to load 3D room scenes, render single-band and multi-band room impulse responses (RIRs), run differentiable material optimization, record ray paths, and calibrate real-world rooms with **ArTrace**.
+
+> 💡 Looking to customize shaders, add new physics, or wrap ArTrace in PyTorch? See the **[Developer & Secondary Development Guide](DEVELOPMENT.md)**.
 
 ---
 
@@ -157,6 +159,10 @@ rir_bands = out["impulse_response"]  # shape: (num_bands, num_listeners, ir_size
 
 See `examples/basic_render.py` for a complete runnable script that plots Schroeder Energy Decay Curves across octave bands.
 
+<p align="center">
+  <img src="assets/multiband_edc.png" alt="Multi-Band Energy Decay Curves" width="95%"/>
+</p>
+
 ---
 
 ## 5. Differentiable Rendering (`Renderer.render_ad`)
@@ -217,6 +223,10 @@ python examples/optimize_materials.py
 python examples/optimize_materials.py --iterations 20 --num-rays 4096 --output renderer_outputs/quick_fit.png
 ```
 
+<p align="center">
+  <img src="assets/differentiable_optimization.png" alt="Differentiable Material Optimization" width="95%"/>
+</p>
+
 ---
 
 ## 6. Path Recording & Visualization
@@ -243,6 +253,10 @@ counts = path_info["path_segment_counts"]           # [N_paths]
 ```
 
 > Disable `enable_path_recording` during large-scale rendering or optimization to avoid extra device-to-host copies.
+
+<p align="center">
+  <img src="assets/ray_paths_3d.png" alt="3D Acoustic Ray Paths and RIR" width="95%"/>
+</p>
 
 ---
 

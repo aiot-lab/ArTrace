@@ -1,6 +1,8 @@
-# API Reference
+# 📘 API Reference
 
-This document describes the complete Python API exposed by the compiled `art_engine` extension module as well as the high-level Python scene and material helpers included in ARTrace.
+This document describes the complete Python API exposed by the compiled `art_engine` extension module as well as the high-level Python scene and material helpers included in **ArTrace**.
+
+> 🛠️ Want to add new methods, shaders, or PyTorch autograd bindings? See the **[Developer & Secondary Development Guide](DEVELOPMENT.md)**.
 
 ---
 

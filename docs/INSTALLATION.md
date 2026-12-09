@@ -1,6 +1,8 @@
-# Installation Guide
+# 📦 Installation Guide
 
-This guide covers all requirements, automated and manual build workflows, and troubleshooting steps for building and installing **ARTrace** (`art_engine`).
+This guide covers all requirements, automated and manual build workflows, and troubleshooting steps for building and installing **ArTrace** (`art_engine`).
+
+> 🛠️ Planning to modify the C++/CUDA engine? Check out the **[Developer & Secondary Development Guide](DEVELOPMENT.md)** after completing setup.
 
 ---
 

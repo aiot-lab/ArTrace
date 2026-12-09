@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1221"/>
+      <stop offset="50%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0F2942"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="ray1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="ray2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <!-- Background card -->
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="16.5" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="150" y1="0" x2="150" y2="300"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <line x1="450" y1="0" x2="450" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="750" y1="0" x2="750" y2="300"/>
+    <line x1="900" y1="0" x2="900" y2="300"/>
+    <line x1="1050" y1="0" x2="1050" y2="300"/>
+  </g>
+
+  <!-- Left geometric 3D room wireframe & ray tracing visual -->
+  <g transform="translate(56, 38)">
+    <!-- Isometric room box -->
+    <polygon points="10,55 155,10 275,52 130,98" fill="#1E293B" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.4"/>
+    <polygon points="10,55 130,98 130,208 10,165" fill="#0F172A" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.4"/>
+    <polygon points="130,98 275,52 275,162 130,208" fill="#1E293B" fill-opacity="0.28" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.4"/>
+
+    <!-- Acoustic wave ripples around source -->
+    <circle cx="72" cy="126" r="42" fill="url(#glow)"/>
+    <circle cx="72" cy="126" r="14" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3"/>
+    <circle cx="72" cy="126" r="24" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.1"/>
+    <circle cx="72" cy="126" r="35" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Ray bounce paths -->
+    <!-- Direct path -->
+    <line x1="72" y1="126" x2="212" y2="128" stroke="#38BDF8" stroke-width="2.2" stroke-dasharray="5,3"/>
+    <!-- 1st bounce (ceiling) -->
+    <polyline points="72,126 146,56 212,128" fill="none" stroke="#818CF8" stroke-width="2"/>
+    <!-- 2nd bounce (floor -> wall) -->
+    <polyline points="72,126 122,188 242,102 212,128" fill="none" stroke="#F472B6" stroke-width="1.8" stroke-opacity="0.9"/>
+    <!-- Diffuse scatter rays -->
+    <line x1="146" y1="56" x2="188" y2="74" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.6"/>
+    <line x1="146" y1="56" x2="112" y2="86" stroke="#A78BFA" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="122" y1="188" x2="164" y2="174" stroke="#F472B6" stroke-width="1.2" stroke-opacity="0.55"/>
+
+    <!-- Bounce hit markers -->
+    <circle cx="146" cy="56" r="3.5" fill="#A78BFA"/>
+    <circle cx="122" cy="188" r="3.5" fill="#F472B6"/>
+    <circle cx="242" cy="102" r="3.5" fill="#F472B6"/>
+
+    <!-- Source node -->
+    <circle cx="72" cy="126" r="6" fill="#38BDF8" filter="url(#blur)"/>
+    <circle cx="72" cy="126" r="5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2"/>
+
+    <!-- Listener node -->
+    <circle cx="212" cy="128" r="6.5" fill="#34D399" filter="url(#blur)"/>
+    <circle cx="212" cy="128" r="5" fill="#ECFDF5" stroke="#34D399" stroke-width="2"/>
+  </g>
+
+  <!-- Right RIR waveform graphic -->
+  <g transform="translate(875, 58)">
+    <rect x="0" y="0" width="272" height="184" rx="12" fill="#0F172A" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2"/>
+    <text x="16" y="24" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">ENERGY RIR &amp; AUTODIFF</text>
+    <!-- Baseline -->
+    <line x1="16" y1="146" x2="256" y2="146" stroke="#334155" stroke-width="1"/>
+    <!-- Impulse spikes -->
+    <g stroke-linecap="round">
+      <line x1="28" y1="146" x2="28" y2="46" stroke="#38BDF8" stroke-width="3.2"/>
+      <line x1="48" y1="146" x2="48" y2="74" stroke="#60A5FA" stroke-width="2.6"/>
+      <line x1="63" y1="146" x2="63" y2="86" stroke="#818CF8" stroke-width="2.4"/>
+      <line x1="78" y1="146" x2="78" y2="95" stroke="#818CF8" stroke-width="2.2"/>
+      <line x1="92" y1="146" x2="92" y2="104" stroke="#A78BFA" stroke-width="2"/>
+      <line x1="106" y1="146" x2="106" y2="109" stroke="#A78BFA" stroke-width="1.9"/>
+      <line x1="120" y1="146" x2="120" y2="114" stroke="#C084FC" stroke-width="1.8"/>
+      <line x1="134" y1="146" x2="134" y2="119" stroke="#C084FC" stroke-width="1.7"/>
+      <line x1="148" y1="146" x2="148" y2="124" stroke="#E879F9" stroke-width="1.6"/>
+      <line x1="164" y1="146" x2="164" y2="128" stroke="#E879F9" stroke-width="1.5"/>
+      <line x1="180" y1="146" x2="180" y2="132" stroke="#F472B6" stroke-width="1.4"/>
+      <line x1="196" y1="146" x2="196" y2="135" stroke="#F472B6" stroke-width="1.3"/>
+      <line x1="214" y1="146" x2="214" y2="138" stroke="#FB7185" stroke-width="1.2"/>
+      <line x1="232" y1="146" x2="232" y2="141" stroke="#FB7185" stroke-width="1.1"/>
+      <line x1="248" y1="146" x2="248" y2="143" stroke="#FB7185" stroke-width="1"/>
+    </g>
+    <!-- Smooth EDC envelope -->
+    <path d="M 28 46 Q 90 92, 155 122 T 250 142" fill="none" stroke="url(#accent)" stroke-width="2.2" stroke-opacity="0.9"/>
+    <!-- Gradient tag -->
+    <rect x="16" y="156" width="112" height="19" rx="5" fill="#1E293B"/>
+    <text x="24" y="169" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">∂L/∂α, ∂L/∂s</text>
+    <rect x="136" y="156" width="120" height="19" rx="5" fill="#1E293B"/>
+    <text x="145" y="169" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">OptiX + Dr.Jit</text>
+  </g>
+
+  <!-- Center Title & Subtitle -->
+  <g transform="translate(382, 84)">
+    <text x="0" y="54" fill="url(#accent)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">ArTrace</text>
+    <text x="2" y="92" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500">Differentiable GPU Acoustic Ray Tracing</text>
+    <text x="2" y="122" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5">CUDA · NVIDIA OptiX · Dr.Jit Autodiff · Multi-Band RIR Synthesis</text>
+
+    <!-- Pill tags -->
+    <g transform="translate(0, 144)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="118" height="26" rx="13" fill="#0EA5E9" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="14" y="17" fill="#7DD3FC">⚡ GPU Ray Trace</text>
+
+      <rect x="128" y="0" width="136" height="26" rx="13" fill="#8B5CF6" fill-opacity="0.16" stroke="#A78BFA" stroke-opacity="0.45"/>
+      <text x="142" y="17" fill="#C4B5FD">∂ End-to-End AD</text>
+
+      <rect x="274" y="0" width="134" height="26" rx="13" fill="#EC4899" fill-opacity="0.16" stroke="#F472B6" stroke-opacity="0.45"/>
+      <text x="288" y="17" fill="#F9A8D4">♫ 1-Pass Bands</text>
+    </g>
+  </g>
+</svg>

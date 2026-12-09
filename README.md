@@ -10,6 +10,7 @@
   <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-17%20%2B%20nanobind-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17"></a>
   <img src="https://img.shields.io/badge/Platform-Linux%20x86__64-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/Citation-CITATION.cff-8B5CF6?style=flat-square" alt="Citation"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -200,6 +201,7 @@ grad_scat = np.array(dr.grad(scat))
 ```text
 ArTrace/
 ├── README.md                    # Project overview, showcase & quick start
+├── LICENSE                      # MIT License
 ├── CITATION.cff                 # GitHub citation metadata
 ├── docs/
 │   ├── INSTALLATION.md          # 📦 Detailed installation & build guide
@@ -255,3 +257,13 @@ If you use **ArTrace** in your research or projects, please cite this repository
   url     = {https://github.com/aiot-lab/ArTrace}
 }
 ```
+
+---
+
+## 📄 License
+
+**ArTrace** is released under the **[MIT License](LICENSE)**.
+
+Third-party components retain their respective licenses:
+- Vendored headers in `engine/include/` (`spdlog`, `indicators`): MIT License.
+- Build/runtime dependencies fetched separately (`Mitsuba 3` / `Dr.Jit`: BSD 3-Clause License; `NVIDIA OptiX SDK`: NVIDIA OptiX EULA).

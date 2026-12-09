@@ -19,6 +19,7 @@ dependencies = [
   "scikit-image>=0.25.2",
 ]
 description = "ARTrace (ART): Differentiable GPU Acoustic Ray Tracing with CUDA, OptiX, and Dr.Jit"
+license = { file = "LICENSE" }
 name = "art"
 readme = "README.md"
 requires-python = ">=3.10"

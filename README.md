@@ -9,6 +9,7 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></a>
   <a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2B%2B-17%20%2B%20nanobind-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17"></a>
   <img src="https://img.shields.io/badge/Platform-Linux%20x86__64-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <a href="https://arxiv.org/abs/2612.14390"><img src="https://img.shields.io/badge/arXiv-2612.14390-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="CITATION.cff"><img src="https://img.shields.io/badge/Citation-CITATION.cff-8B5CF6?style=flat-square" alt="Citation"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22C55E?style=flat-square" alt="License: MIT"></a>
 </p>
@@ -246,15 +247,17 @@ python tests/scaling_check.py
 
 ## 📖 Citation
 
-If you use **ArTrace** in your research or projects, please cite this repository (also available via GitHub's *Cite this repository* button through [CITATION.cff](CITATION.cff)):
+If you use **ArTrace** in your research or projects, please cite our paper ([arXiv:2612.14390](https://arxiv.org/abs/2612.14390), also available via GitHub's *Cite this repository* button through [CITATION.cff](CITATION.cff)):
 
 ```bibtex
-@software{artrace2026,
-  author  = {{AIoT Lab}},
-  title   = {{ArTrace: Differentiable GPU Acoustic Ray Tracing}},
-  year    = {2026},
-  version = {0.1.0},
-  url     = {https://github.com/aiot-lab/ArTrace}
+@misc{lyu2026loomleveraginginsitusmart,
+  title         = {Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference},
+  author        = {Sheng Lyu and Yuemin Yu and Chenshu Wu},
+  year          = {2026},
+  eprint        = {2612.14390},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SD},
+  url           = {https://arxiv.org/abs/2612.14390}
 }
 ```
 

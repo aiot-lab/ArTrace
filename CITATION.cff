@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use ArTrace in your research or software, please cite it using the metadata from this file."
+message: "If you use ArTrace in your research or software, please cite the following paper."
 type: software
 title: "ArTrace: Differentiable GPU Acoustic Ray Tracing"
 version: 0.1.0
@@ -8,7 +8,12 @@ license: MIT
 repository-code: "https://github.com/aiot-lab/ArTrace"
 url: "https://github.com/aiot-lab/ArTrace"
 authors:
-  - name: "AIoT Lab"
+  - family-names: "Lyu"
+    given-names: "Sheng"
+  - family-names: "Yu"
+    given-names: "Yuemin"
+  - family-names: "Wu"
+    given-names: "Chenshu"
 keywords:
   - acoustic ray tracing
   - differentiable rendering
@@ -16,3 +21,21 @@ keywords:
   - optix
   - drjit
   - cuda
+preferred-citation:
+  type: article
+  title: "Loom: Leveraging In-situ Smart Speakers for Scalable Neural Floorplan Inference"
+  authors:
+    - family-names: "Lyu"
+      given-names: "Sheng"
+    - family-names: "Yu"
+      given-names: "Yuemin"
+    - family-names: "Wu"
+      given-names: "Chenshu"
+  year: 2026
+  month: 12
+  journal: "arXiv preprint arXiv:2612.14390"
+  url: "https://arxiv.org/abs/2612.14390"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2612.14390"
+      description: "arXiv preprint"
